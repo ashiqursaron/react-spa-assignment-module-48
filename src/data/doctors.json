@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Cameron Williamson",
+    "speciality": "General Medicine, DNB",
+    "education": "MBBS, MD",
+    "experience": "5+ Years Experience",
+    "reg": "BD 12451254",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Eleanor Vance",
+    "speciality": "Cardiology, DM",
+    "education": "MBBS, MD",
+    "experience": "12+ Years Experience",
+    "reg": "BD 58970321",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 3,
+    "name": "Dr. James Sterling",
+    "speciality": "Pediatrics, DCH",
+    "education": "MBBS, DNB",
+    "experience": "8+ Years Experience",
+    "reg": "BD 30129847",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Olivia Bennett",
+    "speciality": "Dermatology, MD",
+    "education": "MBBS, MD",
+    "experience": "10+ Years Experience",
+    "reg": "BD 74586209",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Marcus Chen",
+    "speciality": "Orthopedics, MS",
+    "education": "MBBS, MS",
+    "experience": "7+ Years Experience",
+    "reg": "BD 22673590",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Sophia Hayes",
+    "speciality": "Neurology, DNB",
+    "education": "MBBS, DM",
+    "experience": "15+ Years Experience",
+    "reg": "BD 90118876",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Noah Patel",
+    "speciality": "Gastroenterology, DM",
+    "education": "MBBS, MD",
+    "experience": "6+ Years Experience",
+    "reg": "BD 45367019",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Chloe Dubois",
+    "speciality": "Ophthalmology, MS",
+    "education": "MBBS, DNB",
+    "experience": "9+ Years Experience",
+    "reg": "BD 81054321",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Ethan Miller",
+    "speciality": "Urology, M.Ch",
+    "education": "MBBS, MS",
+    "experience": "14+ Years Experience",
+    "reg": "BD 67905543",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Ava Rodriguez",
+    "speciality": "Gynecology, MD",
+    "education": "MBBS, DGO",
+    "experience": "11+ Years Experience",
+    "reg": "BD 19283746",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 11,
+    "name": "Dr. Benjamin Li",
+    "speciality": "Pulmonology, DM",
+    "education": "MBBS, MD",
+    "experience": "7+ Years Experience",
+    "reg": "BD 33445566",
+    "image": "/doctor1.png"
+  },
+  {
+    "id": 12,
+    "name": "Dr. Maya Singh",
+    "speciality": "Endocrinology, DNB",
+    "education": "MBBS, MD",
+    "experience": "9+ Years Experience",
+    "reg": "BD 77889900",
+    "image": "/doctor1.png"
+  }
+]

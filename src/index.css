@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in {
+  animation: fade-in 0.3s ease-in-out;
+}
+/* === TOAST ANIMATION STYLES === */
+/* If you are using a modern Tailwind config, you might be able to define this 
+  in tailwind.config.js. However, defining it directly in CSS is the most reliable way 
+  to ensure compatibility with the previous CSS example you provided.
+*/
+.toast {
+  position: fixed;
+  /* top: 30px; */
+  right: 30px;
+  background: white;
+  color: #333;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  padding: 15px 20px;
+  width: 280px;
+  z-index: 9999;
+  /* Add a custom property (variable) */
+    --progress-width: 100%; 
+    position: fixed;
+    top: 30px; /* Assuming you kept the fix from the last request */
+    right: 30px;
+  animation: slideIn 0.4s ease-out forwards;
+}
+
+.animate-slideIn {
+    animation: slideIn 0.4s ease-out forwards;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px); /* Start 50px above its final position */
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0); /* Move to its final position (top: 30px) */
+        opacity: 1;
+    }
+}
+
+
